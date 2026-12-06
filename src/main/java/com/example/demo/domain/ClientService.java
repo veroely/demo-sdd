@@ -4,11 +4,11 @@ import com.example.demo.infrastructure.CustomerRepository;
 
 import lombok.RequiredArgsConstructor;
 @Service
-public class CustomerService {
+public class ClientService {
 
     private final CustomerRepository repository;
 
-    public CustomerService(CustomerRepository repository) {
+    public ClientService(CustomerRepository repository) {
         this.repository = repository;
     }
 }
